@@ -1,0 +1,8 @@
+name=[Bugfix] Stop the Blinding Lights
+id=StopTheBlindingLights
+description=Fixes the broken picture when a fire is between you and a sneaking player. For multiplayer.
+author=Stephen Zhang
+poster=poster.png
+icon=icon.png
+modversion=0.1.0
+versionMin=42.23.0

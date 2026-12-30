@@ -1,0 +1,4 @@
+# Holds local paths
+workshop_upload.vdf
+# Made by tests/make_without_mod.sh
+tests/without_mod.lua
