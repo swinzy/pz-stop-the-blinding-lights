@@ -1,4 +1,5 @@
 version=1
+id=3866308334
 title=[Bugfix] Stop the Blinding Lights
 description=[h1]Fires no longer break your picture when another player is sneaking.[/h1]
 description=

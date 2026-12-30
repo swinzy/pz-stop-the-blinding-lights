@@ -9,6 +9,10 @@
   <img src="preview.png" alt="Stop the Blinding Lights" width="240">
 </p>
 
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3866308334"><img src="https://img.shields.io/badge/Steam_%D0%9C%D0%B0%D0%B9%D1%81%D1%82%D0%B5%D1%80%D0%BD%D1%8F-%D0%9F%D1%96%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%D1%81%D1%8F-2a475e?style=for-the-badge" alt="Майстерня Steam: підписатися"></a>
+</p>
+
 ## Вогонь більше не псує вам картинку, коли інший гравець крадеться
 
 Мод для мережевої гри Project Zomboid (Build 42.23.0). У грі, якщо між вами й гравцем, що крадеться, є вогонь, рослини, машини, паркани
@@ -52,4 +56,6 @@ MIT, окрім зображень: див. [LICENSE](LICENSE) і [LICENSE-ARTWO
 
 ---
 
+- [Майстерня Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3866308334)
+- ID у Майстерні: `3866308334`
 - ID мода: `StopTheBlindingLights`

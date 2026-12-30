@@ -9,6 +9,10 @@
   <img src="preview.png" alt="Stop the Blinding Lights" width="240">
 </p>
 
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3866308334"><img src="https://img.shields.io/badge/Steam_%E5%88%9B%E6%84%8F%E5%B7%A5%E5%9D%8A-%E8%AE%A2%E9%98%85-2a475e?style=for-the-badge" alt="Steam 创意工坊：订阅"></a>
+</p>
+
 ## 别的玩家潜行时，火不再弄坏您的画面
 
 Project Zomboid（Build 42.23.0）多人游戏模组。在原版游戏里，如果您和潜行的玩家之间有火，植物、车辆、栅栏和火本身都会闪烁甚至消失。装上这个模组，它们都好好地留在画面里。
@@ -44,4 +48,6 @@ MIT，图片除外：见 [LICENSE](LICENSE) 和 [LICENSE-ARTWORK.md](LICENSE-ART
 
 ---
 
+- [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3866308334)
+- 创意工坊 ID：`3866308334`
 - 模组 ID：`StopTheBlindingLights`

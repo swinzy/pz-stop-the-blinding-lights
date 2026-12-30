@@ -9,6 +9,10 @@
   <img src="preview.png" alt="Stop the Blinding Lights" width="240">
 </p>
 
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3866308334"><img src="https://img.shields.io/badge/Steam_Workshop-Subscribe-2a475e?style=for-the-badge" alt="Steam Workshop: Subscribe"></a>
+</p>
+
 ## Fires no longer break your picture when another player is sneaking
 
 A mod for Project Zomboid (Build 42.23.0) multiplayer. In the game, a fire between you and a sneaking player makes plants, vehicles,
@@ -51,4 +55,6 @@ MIT, except for the pictures: see [LICENSE](LICENSE) and [LICENSE-ARTWORK.md](LI
 
 ---
 
+- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866308334)
+- Workshop ID: `3866308334`
 - Mod ID: `StopTheBlindingLights`
